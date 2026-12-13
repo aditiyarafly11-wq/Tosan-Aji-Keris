@@ -1,0 +1,17 @@
+{
+  "1": {
+    "nama_persentase": "Biaya Admin Galeri",
+    "jenis": "Penambahan",
+    "nilai_persen": 0.02
+  },
+  "2": {
+    "nama_persentase": "Asuransi Pengiriman",
+    "jenis": "Penambahan",
+    "nilai_persen": 0.005
+  },
+  "3": {
+    "nama_persentase": "Diskon Ambil Langsung",
+    "jenis": "Pengurangan",
+    "nilai_persen": 0.05
+  }
+}

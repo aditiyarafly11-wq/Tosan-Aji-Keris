@@ -1,0 +1,14 @@
+{
+  "1": {
+    "nama_metode": "Transfer Bank",
+    "aktif": true
+  },
+  "2": {
+    "nama_metode": "QRIS",
+    "aktif": true
+  },
+  "3": {
+    "nama_metode": "Tunai",
+    "aktif": true
+  }
+}

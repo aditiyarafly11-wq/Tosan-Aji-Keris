@@ -1,0 +1,20 @@
+{
+  "1": {
+    "nama_lengkap": "Rafli Aditya Wardana",
+    "username": "rafli",
+    "role": "Pemilik Galeri",
+    "no_hp": "081234569001"
+  },
+  "2": {
+    "nama_lengkap": "Reffal",
+    "username": "reffal",
+    "role": "Pengelola Koleksi",
+    "no_hp": "081234569002"
+  },
+  "3": {
+    "nama_lengkap": "Fauzi",
+    "username": "fauzi",
+    "role": "Kasir",
+    "no_hp": "081234569003"
+  }
+}

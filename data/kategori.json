@@ -1,0 +1,10 @@
+{
+  "1": {
+    "nama_kategori": "Keris",
+    "is_pusaka": true
+  },
+  "2": {
+    "nama_kategori": "Aksesoris Keris",
+    "is_pusaka": false
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "1": {
+    "id_user": 3,
+    "id_penyerahan": 2,
+    "id_metode": 1,
+    "nama_pelanggan": "Budi Santoso",
+    "kota_pelanggan": "Indramayu",
+    "tanggal": "2026-11-02",
+    "status": "Selesai"
+  },
+  "2": {
+    "id_user": 3,
+    "id_penyerahan": 1,
+    "id_metode": 3,
+    "nama_pelanggan": "Siti Rahmawati",
+    "kota_pelanggan": "Cirebon",
+    "tanggal": "2026-11-05",
+    "status": "Selesai"
+  },
+  "3": {
+    "id_user": 3,
+    "id_penyerahan": 2,
+    "id_metode": 2,
+    "nama_pelanggan": "Ahmad Fauzan",
+    "kota_pelanggan": "Bandung",
+    "tanggal": "2026-11-09",
+    "status": "Dikirim"
+  },
+  "4": {
+    "id_user": 3,
+    "id_penyerahan": 2,
+    "id_metode": 1,
+    "nama_pelanggan": "Dewi Lestari",
+    "kota_pelanggan": "Jakarta",
+    "tanggal": "2026-11-12",
+    "status": "Lunas"
+  }
+}
